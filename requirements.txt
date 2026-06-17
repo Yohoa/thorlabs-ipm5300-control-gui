@@ -1,0 +1,2 @@
+# No Python package dependencies are required.
+# The web GUI loads Three.js 0.160.0 in the browser from unpkg.com.
